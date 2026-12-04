@@ -1,1 +1,3 @@
-monitor应该是监控其它agent是否偏离用户需求基线，但是我看执行流程的适合monitor最先结束了，speciallist是做什么的，需要自己的subagent不依赖已有的
+monitor应该是监控其它agent是否偏离用户需求基线，但是我看执行流程的适合monitor最先结束了，speciallist是做什么的。
+需要自己的subagent不依赖已有的
+每个阶段都要有记录方便中断继续执行
